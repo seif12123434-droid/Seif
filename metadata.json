@@ -1,0 +1,6 @@
+{
+  "name": "Mawidy",
+  "description": "A bilingual Arabic and English lesson and study schedule reminder app for 3rd Preparatory students with cloud sync, dark/light mode, and recurring reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
